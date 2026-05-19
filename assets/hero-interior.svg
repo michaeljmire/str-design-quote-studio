@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Styled short-term rental interior</title>
+  <desc id="desc">A bright editorial-style interior scene with living, bedroom, game, and outdoor design cues.</desc>
+  <rect width="1600" height="900" fill="#f2f3ee"/>
+  <rect x="0" y="0" width="1600" height="900" fill="#d8e6e0"/>
+  <path d="M0 655 L1600 475 L1600 900 L0 900 Z" fill="#f6f3eb"/>
+  <path d="M0 0 H1600 V260 C1260 330 1144 230 860 286 C590 339 348 304 0 370 Z" fill="#174f49"/>
+  <path d="M1086 64 H1482 V380 H1086 Z" fill="#f3c34f"/>
+  <path d="M1128 104 H1440 V340 H1128 Z" fill="#f8f3df"/>
+  <path d="M1160 136 H1265 V308 H1160 Z" fill="#38688c"/>
+  <path d="M1290 136 H1408 V308 H1290 Z" fill="#bd573f"/>
+  <rect x="142" y="288" width="520" height="310" rx="8" fill="#ffffff"/>
+  <rect x="175" y="320" width="188" height="118" rx="8" fill="#dcebe5"/>
+  <rect x="389" y="320" width="238" height="118" rx="8" fill="#f5ded6"/>
+  <rect x="210" y="479" width="380" height="82" rx="8" fill="#174f49"/>
+  <rect x="248" y="438" width="96" height="68" rx="8" fill="#d2a63a"/>
+  <rect x="432" y="435" width="98" height="72" rx="8" fill="#38688c"/>
+  <rect x="210" y="560" width="380" height="38" rx="8" fill="#123430"/>
+  <rect x="700" y="235" width="308" height="420" rx="8" fill="#ffffff"/>
+  <rect x="728" y="284" width="252" height="152" rx="8" fill="#66506c"/>
+  <rect x="756" y="328" width="196" height="42" rx="8" fill="#f6f3eb"/>
+  <rect x="740" y="474" width="228" height="86" rx="8" fill="#d2a63a"/>
+  <rect x="736" y="558" width="238" height="54" rx="8" fill="#174f49"/>
+  <circle cx="1022" cy="230" r="62" fill="#bd573f"/>
+  <path d="M1022 178 L1050 262 H992 Z" fill="#ffffff" opacity=".9"/>
+  <rect x="1032" y="454" width="190" height="248" rx="8" fill="#263f51"/>
+  <rect x="1060" y="488" width="134" height="82" rx="8" fill="#f3c34f"/>
+  <circle cx="1098" cy="630" r="18" fill="#bd573f"/>
+  <circle cx="1158" cy="630" r="18" fill="#dcebe5"/>
+  <rect x="1260" y="420" width="250" height="180" rx="8" fill="#ffffff"/>
+  <path d="M1288 546 C1326 494 1384 490 1425 546" fill="none" stroke="#174f49" stroke-width="24" stroke-linecap="round"/>
+  <rect x="1278" y="566" width="214" height="34" rx="8" fill="#bd573f"/>
+  <rect x="1322" y="382" width="36" height="86" rx="18" fill="#174f49"/>
+  <circle cx="1340" cy="348" r="48" fill="#d2a63a"/>
+  <rect x="101" y="674" width="1398" height="44" rx="8" fill="#dcded8"/>
+  <rect x="196" y="710" width="380" height="36" rx="8" fill="#174f49" opacity=".22"/>
+  <rect x="700" y="710" width="290" height="36" rx="8" fill="#38688c" opacity=".18"/>
+  <rect x="1070" y="710" width="300" height="36" rx="8" fill="#bd573f" opacity=".18"/>
+  <path d="M0 0 H1600 V900 H0 Z" fill="#000000" opacity=".03"/>
+</svg>

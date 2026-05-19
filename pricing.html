@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>STR Interior Design Quote Studio</title>
+    <meta
+      name="description"
+      content="Estimate design fees, furniture budgets, travel, furnished-property discounts, and total investment for short-term rental interior design projects."
+    >
+    <link rel="stylesheet" href="styles.css?v=3">
+  </head>
+  <body>
+    <header class="pricing-hero">
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand" href="index.html" aria-label="STR Design Packages home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>STR Design Packages</span>
+        </a>
+        <div class="nav-links">
+          <a href="index.html#decision-guide">Best Fit</a>
+          <a href="index.html#packages">Packages</a>
+          <a href="pricing.html" aria-current="page">Pricing</a>
+          <a href="index.html#service-paths">Service Paths</a>
+        </div>
+      </nav>
+
+      <section class="pricing-hero-content">
+        <div>
+          <p class="eyebrow">Quote Studio</p>
+          <h1>Build a client-ready STR design quote without hiding the estimate.</h1>
+          <p>
+            Scope the property, compare package tiers, model the investment, and
+            turn the sheet logic into a clearer proposal path for design,
+            procurement, logistics, and launch.
+          </p>
+        </div>
+        <div class="pricing-source-card">
+          <span class="table-label">Proposal Engine</span>
+          <strong>Design Fee &amp; Furniture Budget Calculator</strong>
+          <p>Calculator, Breakdown, and Assumptions tabs power the quote while the user sees a guided proposal.</p>
+          <a href="https://docs.google.com/spreadsheets/d/1acHv4uVMamO-t7C2JqmFtDBCFff5AU5aDGDVW6hJsYE/edit" rel="noreferrer">
+            Open Sheet
+          </a>
+        </div>
+      </section>
+    </header>
+
+    <main class="pricing-page">
+      <section class="quote-studio-intro" aria-labelledby="quote-studio-title">
+        <div class="section-heading">
+          <p class="eyebrow">User Flow</p>
+          <h2 id="quote-studio-title">One page that moves from scope to proposal.</h2>
+          <p>
+            The calculator now behaves like a quote studio: inputs stay on the
+            left, the live client-facing quote stays on the right, and the
+            internal math remains available below for review.
+          </p>
+        </div>
+        <div class="studio-steps" aria-label="Quote studio flow">
+          <article>
+            <span>1</span>
+            <strong>Scope</strong>
+            <p>Capture the property, service path, guest capacity, immersion, and fulfillment choices.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <strong>Recommend</strong>
+            <p>Show the best package fit, live tier comparison, and what changes the number.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <strong>Propose</strong>
+            <p>Preview design journey, procurement, logistics, ROI scenario, and the saved quote record.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="pricing-tool" aria-labelledby="pricing-tool-title">
+        <form class="pricing-form" data-pricing-form>
+          <div class="form-heading">
+            <p class="eyebrow">Project Scope</p>
+            <h2 id="pricing-tool-title">Start with the client and property.</h2>
+          </div>
+
+          <div class="form-section">
+            <label>
+              <span>Project Name / Client</span>
+              <input name="projectName" placeholder="Client or property nickname" autocomplete="off">
+            </label>
+            <label>
+              <span>Property Address</span>
+              <input name="propertyAddress" placeholder="City, state, or full address" autocomplete="off">
+            </label>
+            <div class="form-grid-two">
+              <label>
+                <span>Primary Goal</span>
+                <select name="projectGoal">
+                  <option value="launch">Launch a new STR</option>
+                  <option value="raiseAdr">Raise nightly rate</option>
+                  <option value="differentiate">Create a standout themed listing</option>
+                  <option value="refresh">Refresh an existing furnished property</option>
+                </select>
+              </label>
+              <label>
+                <span>Target Launch Window</span>
+                <select name="launchWindow">
+                  <option value="standard">Flexible timing</option>
+                  <option value="soon">4-6 weeks</option>
+                  <option value="rush">ASAP / rush path</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <span class="input-label">Revenue Scenario</span>
+            <div class="form-grid-four">
+              <label>
+                <span>Current ADR</span>
+                <input name="currentAdr" type="number" min="0" step="10" value="275">
+              </label>
+              <label>
+                <span>Current Occupancy</span>
+                <input name="currentOccupancy" type="number" min="0" max="100" step="1" value="55">
+              </label>
+              <label>
+                <span>Nightly Rate Lift</span>
+                <input name="rateLift" type="number" min="0" max="100" step="1" value="24">
+              </label>
+              <label>
+                <span>Occupancy Lift</span>
+                <input name="occupancyLift" type="number" min="0" max="45" step="1" value="8">
+              </label>
+            </div>
+            <p class="field-note">
+              These assumptions create a planning scenario only. Final revenue depends on market, operations, listing quality, and regulation.
+            </p>
+          </div>
+
+          <div class="form-section">
+            <span class="input-label">Fulfillment Choices</span>
+            <div class="form-grid-three">
+              <label>
+                <span>Receiving / Delivery</span>
+                <select name="deliveryMode">
+                  <option value="diy">Client receives packages</option>
+                  <option value="receiving">Receiving support</option>
+                  <option value="consolidated" selected>Consolidated delivery</option>
+                </select>
+              </label>
+              <label>
+                <span>Installation</span>
+                <select name="installMode">
+                  <option value="diy">Client-led install</option>
+                  <option value="guided">Guided install support</option>
+                  <option value="whiteGlove" selected>White glove install</option>
+                </select>
+              </label>
+              <label>
+                <span>Photography</span>
+                <select name="photoMode">
+                  <option value="diy">Client handles photos</option>
+                  <option value="pro" selected>Professional photography</option>
+                  <option value="launch">Photography + launch staging</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <span class="input-label">Execution Model</span>
+            <div class="segmented-control" role="radiogroup" aria-label="Execution model">
+              <label>
+                <input type="radio" name="serviceMode" value="onsite" checked>
+                <span>On-site / Full Service</span>
+              </label>
+              <label>
+                <input type="radio" name="serviceMode" value="remote">
+                <span>Remote Design</span>
+              </label>
+            </div>
+            <label>
+              <span>Selected Project Tier</span>
+              <select name="tier">
+                <option value="standard">Standard</option>
+                <option value="theme">Theme</option>
+                <option value="themePlus">Theme Plus</option>
+                <option value="immersive" selected>Immersive</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-section form-grid-three">
+            <label>
+              <span>Square Footage</span>
+              <input name="sqft" type="number" min="1" step="1" value="2965">
+            </label>
+            <label>
+              <span>Bedrooms</span>
+              <input name="bedrooms" type="number" min="0" step="1" value="5">
+            </label>
+            <label>
+              <span>Sleep Spaces</span>
+              <input name="sleepSpaces" type="number" min="0" step="1" value="12">
+            </label>
+          </div>
+
+          <div class="form-section toggle-grid">
+            <label class="toggle-row">
+              <input name="localDesigner" type="checkbox" checked>
+              <span>Local designer</span>
+            </label>
+            <label class="toggle-row">
+              <input name="pool" type="checkbox">
+              <span>Pool</span>
+            </label>
+            <label class="toggle-row">
+              <input name="garage" type="checkbox" checked>
+              <span>Garage / game room</span>
+            </label>
+            <label class="toggle-row">
+              <input name="largeBackyard" type="checkbox" checked>
+              <span>Large backyard / amenities</span>
+            </label>
+            <label class="toggle-row">
+              <input name="dumpster" type="checkbox" checked>
+              <span>Dumpster</span>
+            </label>
+          </div>
+
+          <div class="form-section furnished-section">
+            <label class="toggle-row">
+              <input name="furnished" type="checkbox">
+              <span>Property already furnished</span>
+            </label>
+            <label>
+              <span>% of physical furniture being kept</span>
+              <input name="percentKept" type="range" min="0" max="100" step="5" value="75">
+            </label>
+            <output data-percent-kept>75%</output>
+          </div>
+
+          <div class="form-section immersive-section" data-immersive-section>
+            <div>
+              <span class="input-label">Immersive Room Breakdown</span>
+              <p>Used for Theme Plus and Immersive quotes.</p>
+            </div>
+            <label>
+              <span># Immersive Bedrooms</span>
+              <input name="immersiveBedrooms" type="number" min="0" step="1" value="4">
+            </label>
+            <div class="toggle-grid">
+              <label class="toggle-row">
+                <input name="immersiveGarage" type="checkbox" checked>
+                <span>Immersive garage</span>
+              </label>
+              <label class="toggle-row">
+                <input name="immersiveLoft" type="checkbox" checked>
+                <span>Immersive loft</span>
+              </label>
+              <label class="toggle-row">
+                <input name="immersiveLiving" type="checkbox">
+                <span>Immersive living room</span>
+              </label>
+              <label class="toggle-row">
+                <input name="immersiveDining" type="checkbox">
+                <span>Immersive dining room</span>
+              </label>
+              <label class="toggle-row">
+                <input name="immersiveBackyard" type="checkbox">
+                <span>Immersive backyard</span>
+              </label>
+            </div>
+            <div class="form-grid-three">
+              <label>
+                <span>Loft Sqft</span>
+                <input name="loftSqft" type="number" min="0" step="1" value="600">
+              </label>
+              <label>
+                <span>Living Room Sqft</span>
+                <input name="livingSqft" type="number" min="0" step="1" value="500">
+              </label>
+              <label>
+                <span>Dining Room Sqft</span>
+                <input name="diningSqft" type="number" min="0" step="1" value="500">
+              </label>
+            </div>
+          </div>
+        </form>
+
+        <aside class="pricing-results" aria-live="polite">
+          <div class="selected-quote" data-selected-quote></div>
+          <div class="proposal-panel" data-client-proposal></div>
+          <div class="tier-results" data-tier-results></div>
+        </aside>
+      </section>
+
+      <section class="proposal-modules" aria-labelledby="proposal-modules-title">
+        <div class="section-heading">
+          <p class="eyebrow">Client Proposal Preview</p>
+          <h2 id="proposal-modules-title">Show the value behind the number.</h2>
+        </div>
+        <div class="proposal-grid" data-proposal-modules></div>
+      </section>
+
+      <section class="pricing-breakdown" aria-labelledby="breakdown-title">
+        <div class="section-heading">
+          <p class="eyebrow">Internal Review</p>
+          <h2 id="breakdown-title">Audit what is driving the number.</h2>
+          <p>
+            This is the team-facing math layer. It stays available for review,
+            but the client can make decisions from the proposal summary above.
+          </p>
+        </div>
+        <div class="breakdown-grid">
+          <article class="breakdown-panel" data-design-breakdown></article>
+          <article class="breakdown-panel" data-furniture-breakdown></article>
+        </div>
+      </section>
+
+      <section class="database-section" aria-labelledby="database-title">
+        <div class="section-heading">
+          <p class="eyebrow">Database Ready</p>
+          <h2 id="database-title">Quote data is saved as structured records.</h2>
+          <p>
+            The page keeps the assumptions database in code and creates a clean
+            quote payload for a future CRM, proposal system, or database table.
+          </p>
+        </div>
+        <div class="database-grid">
+          <article class="database-card">
+            <div class="database-actions">
+              <button class="button button-primary" type="button" data-save-quote>Save Quote</button>
+              <button class="button button-plain" type="button" data-copy-json>Copy JSON</button>
+            </div>
+            <pre data-quote-json></pre>
+          </article>
+          <article class="database-card">
+            <div class="database-card-head">
+              <span class="table-label">Saved Estimates</span>
+              <button class="button button-plain" type="button" data-clear-quotes>Clear</button>
+            </div>
+            <div data-saved-quotes></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Pricing logic from Design Fee &amp; Furniture Budget Calculator</span>
+      <a href="index.html">Back to Packages</a>
+    </footer>
+
+    <script src="pricing.js"></script>
+  </body>
+</html>
